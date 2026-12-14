@@ -19,12 +19,18 @@ sideC2 = The side that the calf was in for the second conditioning (L = left, R 
 Treatment	= Treatment that the calf received (M = meloxicam- additional pain relief, C = control, no additional pain relief)
 raw30	= CPA - the time that the calf spent in the second conditioning (treatment) pen for the full 30 minute duration of the test 
 CPA	= A CPA measure that accounts for baseline preference (test - habituation) for the full 30 minute duration of the test 
+Hab_time_for_c2_pen = time spent in second conditioning pen during habituation 
+C2pen = Te colour that the calf was in for the second conditioning 
 
 python data project 
 This contains extracted data from the BORIS video files by minute (1-30), one row for each calf and each pen (blue and white).
 Calf_ID = Number of the calf 
 pen = conditioning pen colour (blue or white)
 min_1 - min_30 = the time in seconds that each calf spent in each pen per minute 
+
+You will need to install the following library ion not already installed, and then restart session:
+
+!pip install pingouin
 
 You will need to load the following libraries:
 
@@ -33,7 +39,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 import statsmodels.formula.api as smf
 import seaborn as sns
-
+import pingouin as pg
+import statsmodels.api as sm
 Usage:
 
 Upload both datasets and the code file into a program such as Google Colab and run all code cells.
