@@ -41,6 +41,11 @@ import statsmodels.formula.api as smf
 import seaborn as sns
 import pingouin as pg
 import statsmodels.api as sm
+
 Usage:
 
-Upload both datasets and the code file into a program such as Google Colab and run all code cells.
+Upload both datasets and the code file into a program such as Google Colab and run all code cells
+
+Output:
+
+Model assumption visual check plots, model summary output, two plots of treatment effect size by test time: one of modelled data and one of non-modelled data 
